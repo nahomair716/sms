@@ -1,0 +1,4 @@
+sms-ai-bot/
+├── app.py
+├── requirements.txt
+└── render.yaml   (optional)
